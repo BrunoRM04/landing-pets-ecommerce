@@ -1,0 +1,15 @@
+node_modules/
+.firebase/
+.venv/
+*.log
+firebase-debug.log*
+.DS_Store
+Thumbs.db
+
+# Endpoint de mail (server/): nunca versionar credenciales SMTP
+server/.env
+
+# Material interno: no debe publicarse ni versionarse
+*.pdf
+pets.png
+ChatGPT Image*.png

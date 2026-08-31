@@ -1,0 +1,49 @@
+{
+  "hosting": {
+    "public": "public",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "cleanUrls": true,
+    "trailingSlash": false,
+    "headers": [
+      {
+        "comment": "HTML: nunca se cachea. Cada visita trae la version actual, y como el HTML referencia styles.css?v=<hash> y script.js?v=<hash>, un deploy se ve al instante sin F5.",
+        "source": "/",
+        "headers": [
+          { "key": "Cache-Control", "value": "no-store, must-revalidate" }
+        ]
+      },
+      {
+        "source": "**/*.@(html)",
+        "headers": [
+          { "key": "Cache-Control", "value": "no-store, must-revalidate" }
+        ]
+      },
+      {
+        "comment": "CSS y JS: el ?v=<hash> cambia en cada deploy, asi que la URL nueva nunca puede venir de cache. Se permite guardar para que las visitas repetidas sean rapidas.",
+        "source": "**/*.@(css|js)",
+        "headers": [
+          { "key": "Cache-Control", "value": "public, max-age=604800" }
+        ]
+      },
+      {
+        "comment": "Imagenes: se revalidan contra el servidor, asi cambiar una foto se ve de una.",
+        "source": "**/*.@(jpg|jpeg|png|webp|svg|ico|gif|avif)",
+        "headers": [
+          { "key": "Cache-Control", "value": "no-cache" }
+        ]
+      },
+      {
+        "source": "**",
+        "headers": [
+          { "key": "X-Content-Type-Options", "value": "nosniff" },
+          { "key": "X-Frame-Options", "value": "SAMEORIGIN" },
+          { "key": "Referrer-Policy", "value": "strict-origin-when-cross-origin" }
+        ]
+      }
+    ]
+  }
+}

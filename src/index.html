@@ -1,0 +1,529 @@
+<!doctype html>
+<html lang="es-UY">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="SSG Salud Vital Pets: planes de asistencia veterinaria desde $180 por mes." />
+  <title>SSG Salud Vital Pets | Protección veterinaria 24/7</title>
+  <link rel="icon" type="image/png" href="ssg-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="encabezado" id="inicio">
+    <div class="contenedor navegacion">
+      <a class="marca" href="#inicio" aria-label="SSG Assistance, inicio">
+        <img src="ssg-logo.png" alt="SSG Assistance" class="marca__logo" />
+      </a>
+      <nav class="navegacion__enlaces" aria-label="Navegación principal">
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#planes">Planes</a>
+        <a href="#comparador">Comparar</a>
+        <a href="#preguntas">Preguntas</a>
+      </nav>
+      <button class="boton boton--oscuro boton--chico js-ir-planes">Contratar ahora</button>
+      <button class="boton-menu" id="botonMenu" aria-label="Abrir menú" aria-expanded="false" aria-controls="menuMovil">
+        <span class="boton-menu__barras"><i></i><i></i><i></i></span>
+      </button>
+    </div>
+    <div class="menu-movil" id="menuMovil">
+      <nav class="menu-movil__interior" aria-label="Navegación móvil">
+        <a href="#como-funciona"><span>Cómo funciona</span><i>→</i></a>
+        <a href="#planes"><span>Planes</span><i>→</i></a>
+        <a href="#comparador"><span>Comparar</span><i>→</i></a>
+        <a href="#preguntas"><span>Preguntas</span><i>→</i></a>
+        <button class="boton boton--primario boton--completo js-ir-planes">Contratar ahora</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="portada">
+      <div class="contenedor portada__grilla">
+        <div class="portada__texto aparecer">
+          <h1>Que una duda no se convierta en <em>una urgencia.</em></h1>
+          <p class="portada__bajada">Veterinarios disponibles 24/7 y planes simples para proteger a tus mascotas <strong>desde $180 por mes.</strong></p>
+
+          <div class="portada__respaldo">
+            <div><span class="icono-respaldo">24/7</span><p><strong>Atención veterinaria</strong><small>cuando la necesitás</small></p></div>
+            <div><span class="icono-respaldo">🐾</span><p><strong>Una sola cuota</strong><small>según el plan elegido</small></p></div>
+            <div><span class="icono-respaldo">UY</span><p><strong>Respaldo local</strong><small>SSG Assistance</small></p></div>
+          </div>
+
+          <div class="portada__acciones">
+            <button class="boton boton--primario boton--grande js-ir-planes">Elegir mi plan <span>→</span></button>
+            <button class="boton boton--fantasma boton--grande" id="abrirRecomendador">¿Cuál me conviene?</button>
+          </div>
+          <p class="texto-chico">Sin vueltas. Elegís el nivel de cobertura y empezás tu afiliación.</p>
+        </div>
+
+        <div class="portada__imagen aparecer aparecer--demora">
+          <div class="tarjeta-mascota">
+            <div class="tarjeta-mascota__imagen" role="img" aria-label="Persona abrazando a su perro"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="franja-confianza">
+      <div class="contenedor franja-confianza__grilla">
+        <div><span>✓</span> Atención 24/7</div>
+        <div><span>✓</span> Veterinarios especializados</div>
+        <div><span>✓</span> Planes desde $180</div>
+        <div><span>✓</span> Cobertura para varias mascotas</div>
+      </div>
+    </section>
+
+    <section class="seccion-problema seccion" id="como-funciona">
+      <div class="contenedor">
+        <div class="titulo-seccion titulo-seccion--centrado aparecer">
+          <span class="volanta">EL PROBLEMA NO AVISA</span>
+          <h2>Son las 2:17 AM. Tu mascota está rara.<br><span>¿Esperás hasta mañana?</span></h2>
+          <p>La diferencia entre tener respaldo y empezar a buscar respuestas en internet cuando ya estás preocupado.</p>
+        </div>
+        <div class="problema-grilla">
+          <article class="tarjeta-problema tarjeta-problema--apagada aparecer">
+            <span class="tarjeta-problema__etiqueta">SIN COBERTURA</span>
+            <div class="hora-celular">02:17</div>
+            <h3>Buscar, dudar, esperar.</h3>
+            <ul>
+              <li><span>×</span> No sabés si es una urgencia.</li>
+              <li><span>×</span> No sabés a quién consultar.</li>
+              <li><span>×</span> Cada minuto aumenta la preocupación.</li>
+            </ul>
+          </article>
+          <div class="insignia-vs">VS</div>
+          <article class="tarjeta-problema tarjeta-problema--activa aparecer aparecer--demora">
+            <span class="tarjeta-problema__etiqueta">CON SSG PETS</span>
+            <div class="hora-celular">02:18 <span>● conectado</span></div>
+            <h3>Consultás. Entendés. Actuás.</h3>
+            <ul>
+              <li><span>✓</span> Orientación veterinaria 24/7.</li>
+              <li><span>✓</span> Sabés qué hacer en el momento.</li>
+              <li><span>✓</span> Y con planes superiores, sumás más respaldo.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="planes seccion" id="planes">
+      <div class="contenedor">
+        <div class="titulo-seccion aparecer">
+          <span class="volanta">3 FORMAS DE ESTAR MÁS TRANQUILO</span>
+          <h2>Elegí el plan que mejor se adapta a tus mascotas.</h2>
+          <p>Sin comparar seguros imposibles de entender. Empezá por lo que realmente necesitás.</p>
+        </div>
+
+        <div class="tarjetas-plan">
+          <article class="tarjeta-plan aparecer" data-card-plan="180">
+            <div class="tarjeta-plan__cabecera">
+              <span class="icono-plan"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="6.6" cy="9.4" rx="2.5" ry="3.1"/><ellipse cx="17.4" cy="9.4" rx="2.5" ry="3.1"/><ellipse cx="10.2" cy="4.6" rx="2.2" ry="2.9"/><ellipse cx="13.8" cy="4.6" rx="2.2" ry="2.9"/><path d="M12 12.4c3.1 0 5.6 2.3 5.6 5.1 0 2-1.5 3.4-3.6 3.4-1 0-1.5-.3-2-.3s-1 .3-2 .3c-2.1 0-3.6-1.4-3.6-3.4 0-2.8 2.5-5.1 5.6-5.1z"/></svg></span>
+              <div><span class="nombre-plan">PETS 180</span><h3>Consultá cuando quieras</h3></div>
+            </div>
+            <p class="tarjeta-plan__descripcion">Para quien quiere una respuesta profesional antes de decidir qué hacer.</p>
+            <div class="precio"><span>$U</span><strong>180</strong><small>/mes</small></div>
+            <div class="alcance-plan">✓ Cubre todas las mascotas de la casa · Todo el país</div>
+            <ul class="beneficios">
+              <li><span>✓</span><b>Telemedicina veterinaria 24/7</b></li>
+              <li><span>✓</span>Hasta 5 consultas al mes (máx. 2 por semana)</li>
+              <li><span>✓</span>Orientación clara desde tu celular</li>
+              <li><span>✓</span>Disponible en todo el país</li>
+            </ul>
+            <button class="boton boton--contorno boton--completo js-contratar" data-plan="180">Elegir plan $180</button>
+            <button class="boton-enlace js-detalle-plan" data-plan="180">Ver condiciones →</button>
+          </article>
+
+          <article class="tarjeta-plan tarjeta-plan--destacada aparecer aparecer--demora" data-card-plan="430">
+            <div class="tarjeta-plan__cabecera">
+              <span class="icono-plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l7.6 3v6.4c0 4.7-3.2 8.9-7.6 10.5-4.4-1.6-7.6-5.8-7.6-10.5V4.8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><ellipse cx="9.5" cy="10" rx="1.15" ry="1.5"/><ellipse cx="14.5" cy="10" rx="1.15" ry="1.5"/><ellipse cx="11.1" cy="7.7" rx="1" ry="1.35"/><ellipse cx="12.9" cy="7.7" rx="1" ry="1.35"/><path d="M12 11.5c1.6 0 2.9 1.2 2.9 2.7 0 1-.8 1.8-1.9 1.8-.5 0-.8-.2-1-.2s-.5.2-1 .2c-1.1 0-1.9-.8-1.9-1.8 0-1.5 1.3-2.7 2.9-2.7z"/></svg></span>
+              <div><span class="nombre-plan">PETS 430</span><h3>Protección para el día a día</h3></div>
+            </div>
+            <p class="tarjeta-plan__descripcion">Sumá urgencias, internación y descuentos para bajar el impacto de un imprevisto.</p>
+            <div class="precio"><span>$U</span><strong>430</strong><small>/mes</small></div>
+            <div class="alcance-plan">✓ Todas las mascotas de la casa</div>
+            <ul class="beneficios">
+              <li><span>✓</span><b>Telemedicina 24 horas</b></li>
+              <li><span>✓</span>3 urgencias a domicilio sin costo al año*</li>
+              <li><span>✓</span>1er día de internación sin costo*</li>
+              <li><span>✓</span>30% OFF cirugía de urgencia</li>
+              <li><span>✓</span>20% OFF cementerio*</li>
+              <li><span>✓</span>10% OFF en pet shop asociado</li>
+            </ul>
+            <button class="boton boton--primario boton--completo js-contratar" data-plan="430">Elegir plan $430 →</button>
+            <button class="boton-enlace js-detalle-plan" data-plan="430">Ver condiciones →</button>
+          </article>
+
+          <article class="tarjeta-plan tarjeta-plan--premium aparecer aparecer--demora2" data-card-plan="750">
+            <div class="brillo-premium"></div>
+            <div class="tarjeta-plan__cabecera">
+              <span class="icono-plan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.2l-1.5-1.4C5.4 15.2 2.4 12.5 2.4 9.1 2.4 6.4 4.5 4.3 7.2 4.3c1.5 0 3 .7 3.9 1.9l.9 1.1.9-1.1c.9-1.2 2.4-1.9 3.9-1.9 2.7 0 4.8 2.1 4.8 4.8 0 3.4-3 6.1-8.1 10.7z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><ellipse cx="9.7" cy="10.3" rx="1.05" ry="1.4"/><ellipse cx="14.3" cy="10.3" rx="1.05" ry="1.4"/><ellipse cx="11.15" cy="8.2" rx=".92" ry="1.25"/><ellipse cx="12.85" cy="8.2" rx=".92" ry="1.25"/><path d="M12 11.7c1.5 0 2.7 1.1 2.7 2.5 0 .95-.72 1.65-1.75 1.65-.45 0-.72-.18-.95-.18s-.5.18-.95.18c-1.03 0-1.75-.7-1.75-1.65 0-1.4 1.2-2.5 2.7-2.5z"/></svg></span>
+              <div><span class="nombre-plan">SALUD VITAL PETS+</span><h3>Que el costo no decida por vos</h3></div>
+            </div>
+            <p class="tarjeta-plan__descripcion">Cobertura integral para familias que buscan resolver urgencias con el mayor respaldo.</p>
+            <div class="precio"><span>$U</span><strong>750</strong><small>/mes</small></div>
+            <div class="alcance-plan">✓ Hasta 4 mascotas · +$180 por adicional</div>
+            <ul class="beneficios">
+              <li><span>✓</span><b>Videoconsultas veterinarias ilimitadas</b></li>
+              <li><span>✓</span>Hasta 2 urgencias a domicilio/mes*</li>
+              <li><span>✓</span>Hasta 3 días de internación/mes*</li>
+              <li><span>✓</span>1 cirugía de urgencia/año 100% cubierta*</li>
+              <li><span>✓</span>$1000/mes en bonos para análisis*</li>
+              <li><span>✓</span>15% OFF en Turacion.com</li>
+            </ul>
+            <button class="boton boton--claro boton--completo js-contratar" data-plan="750">Elegir Vital Pets+ →</button>
+            <button class="boton-enlace boton-enlace--claro js-detalle-plan" data-plan="750">Ver condiciones →</button>
+          </article>
+        </div>
+        <!-- Indicadores del carrusel: solo visibles en móvil. -->
+        <div class="planes-puntos" id="planesPuntos" aria-hidden="true">
+          <button type="button" class="planes-punto" data-ir="0" aria-label="Ver plan PETS 180"></button>
+          <button type="button" class="planes-punto esta-activo" data-ir="1" aria-label="Ver plan Vital Pets+"></button>
+          <button type="button" class="planes-punto" data-ir="2" aria-label="Ver plan PETS 430"></button>
+        </div>
+        <p class="planes-nota">* Urgencias, internación y cementerio comienzan a los 90 días de afiliación. Las urgencias a domicilio cubren Montevideo, zona metropolitana, Maldonado ciudad y Punta del Este. Podés ver el detalle completo en “Ver condiciones”.</p>
+      </div>
+    </section>
+
+    <section class="recomendador seccion" id="recomendador">
+      <div class="contenedor recomendador__grilla">
+        <div class="recomendador__texto aparecer">
+          <span class="volanta volanta--clara">EN 20 SEGUNDOS</span>
+          <h2>No elijas por precio.<br>Elegí por lo que querés resolver.</h2>
+          <p>Respondé tres cosas y te mostramos qué plan encaja mejor con tu situación.</p>
+          <div class="recomendador__puntos">
+            <span>1. Cantidad de mascotas</span>
+            <span>2. Nivel de respaldo</span>
+            <span>3. Qué te preocupa más</span>
+          </div>
+        </div>
+        <div class="recomendador-tarjeta aparecer aparecer--demora" id="recomendadorTarjeta">
+          <div class="recomendador-progreso"><i id="recomendadorProgreso"></i></div>
+          <div class="recomendador-paso esta-activo" data-step="1">
+            <span class="etiqueta-paso">PREGUNTA 1 DE 3</span>
+            <h3>¿Cuántas mascotas viven con vos?</h3>
+            <div class="opcion-grilla opcion-grilla--mascotas">
+              <button class="opcion" data-value="1">1</button>
+              <button class="opcion" data-value="2">2</button>
+              <button class="opcion" data-value="3">3</button>
+              <button class="opcion" data-value="4">4</button>
+              <button class="opcion opcion--ancha" data-value="5">5 o más</button>
+            </div>
+          </div>
+          <div class="recomendador-paso" data-step="2">
+            <span class="etiqueta-paso">PREGUNTA 2 DE 3</span>
+            <h3>¿Qué nivel de respaldo buscás?</h3>
+            <div class="opcion-lista">
+              <button class="opcion opcion--texto" data-value="consultas"><b>💬 Solo quiero consultar</b><small>Orientación veterinaria cuando tenga una duda.</small></button>
+              <button class="opcion opcion--texto" data-value="urgencias"><b>🚑 Quiero cubrir imprevistos</b><small>Urgencias, internación y descuentos.</small></button>
+              <button class="opcion opcion--texto" data-value="total"><b>🛡️ Quiero máxima cobertura</b><small>Urgencias, cirugía, internación y análisis.</small></button>
+            </div>
+          </div>
+          <div class="recomendador-paso" data-step="3">
+            <span class="etiqueta-paso">PREGUNTA 3 DE 3</span>
+            <h3>¿Qué te preocupa más?</h3>
+            <div class="opcion-lista">
+              <button class="opcion opcion--texto" data-value="dudas"><b>Una duda fuera de horario</b></button>
+              <button class="opcion opcion--texto" data-value="urgencia"><b>Una urgencia inesperada</b></button>
+              <button class="opcion opcion--texto" data-value="costo"><b>Un gasto veterinario grande</b></button>
+            </div>
+          </div>
+          <div class="recomendador-resultado" id="recomendadorResultado">
+            <span class="etiqueta-paso">TU PLAN RECOMENDADO</span>
+            <div class="resultado-insignia" id="resultadoInsignia">PETS 430</div>
+            <h3 id="resultadoTitulo">Protección para el día a día</h3>
+            <p id="resultadoTexto">Por lo que nos contaste, este plan te da un buen equilibrio entre asistencia y costo mensual.</p>
+            <div class="resultado-precio"><span>Desde</span><strong>$<b id="resultadoPrecio">430</b><small>/mes</small></strong></div>
+            <button class="boton boton--primario boton--completo js-contratar" id="resultadoContratar" data-plan="430">Quiero este plan →</button>
+            <button class="boton-enlace" id="reiniciarRecomendador">Volver a empezar</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="comparador seccion" id="comparador">
+      <div class="contenedor">
+        <div class="titulo-seccion titulo-seccion--centrado aparecer">
+          <span class="volanta">TODO CLARO ANTES DE ELEGIR</span>
+          <h2>Compará los planes de un vistazo.</h2>
+        </div>
+        <div class="comparador-caja aparecer">
+          <table class="tabla-planes">
+            <thead>
+              <tr>
+                <th scope="col">Beneficio</th>
+                <th scope="col"><span>PETS 180</span><b>$180</b></th>
+                <th scope="col" class="tabla-destacada"><span>PETS 430</span><b>$430</b></th>
+                <th scope="col"><span>VITAL PETS+</span><b>$750</b></th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row">Telemedicina 24/7</th><td data-plan="PETS 180">✓ 5 consultas/mes</td><td class="tabla-destacada" data-plan="PETS 430">✓ Incluida</td><td data-plan="VITAL PETS+">✓ Videoconsultas ilimitadas</td></tr>
+              <tr><th scope="row">Mascotas incluidas</th><td data-plan="PETS 180">Todas las del hogar</td><td class="tabla-destacada" data-plan="PETS 430">Todas las del hogar</td><td data-plan="VITAL PETS+">Hasta 4 (+$180 c/u extra)</td></tr>
+              <tr><th scope="row">Urgencia a domicilio</th><td data-plan="PETS 180">—</td><td class="tabla-destacada" data-plan="PETS 430">3 sin costo/año*</td><td data-plan="VITAL PETS+">Hasta 2/mes*</td></tr>
+              <tr><th scope="row">Internación</th><td data-plan="PETS 180">—</td><td class="tabla-destacada" data-plan="PETS 430">1er día $0, luego 20% OFF*</td><td data-plan="VITAL PETS+">Hasta 3 días/mes*</td></tr>
+              <tr><th scope="row">Cirugía de urgencia</th><td data-plan="PETS 180">—</td><td class="tabla-destacada" data-plan="PETS 430">30% OFF</td><td data-plan="VITAL PETS+">1/año 100% cubierta*</td></tr>
+              <tr><th scope="row">Análisis clínicos</th><td data-plan="PETS 180">—</td><td class="tabla-destacada" data-plan="PETS 430">—</td><td data-plan="VITAL PETS+">$1000 en bonos/mes*</td></tr>
+              <tr><th scope="row">Cementerio</th><td data-plan="PETS 180">—</td><td class="tabla-destacada" data-plan="PETS 430">20% OFF*</td><td data-plan="VITAL PETS+">Cremación o parcela*</td></tr>
+              <tr><th scope="row">Beneficio en compras</th><td data-plan="PETS 180">—</td><td class="tabla-destacada" data-plan="PETS 430">10% OFF pet shop asociado</td><td data-plan="VITAL PETS+">15% OFF Turacion.com</td></tr>
+              <tr><th scope="row">Zona de cobertura</th><td data-plan="PETS 180">Todo el país</td><td class="tabla-destacada" data-plan="PETS 430">Urgencias: Mvd, zona metro, Maldonado y Punta del Este</td><td data-plan="VITAL PETS+">Urgencias: Mvd, zona metro, Maldonado y Punta del Este</td></tr>
+              <tr class="tabla-acciones">
+                <th scope="row"></th>
+                <td data-plan="PETS 180"><button class="mini-cta js-contratar" data-plan="180">Elegir</button></td>
+                <td class="tabla-destacada" data-plan="PETS 430"><button class="mini-cta mini-cta--primario js-contratar" data-plan="430">Elegir</button></td>
+                <td data-plan="VITAL PETS+"><button class="mini-cta js-contratar" data-plan="750">Elegir</button></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <!-- En móvil la tabla no entra a lo ancho: se muestra un plan por tarjeta. -->
+        <div class="comparador-movil">
+          <article class="comparador-tarjeta">
+            <header class="comparador-tarjeta__cabecera">
+              <span class="comparador-tarjeta__nombre">PETS 180</span>
+              <strong class="comparador-tarjeta__precio">$180<small>/mes</small></strong>
+            </header>
+            <ul class="comparador-lista">
+              <li class="comparador-item"><span>Telemedicina 24/7</span><b>✓ 5 consultas/mes</b></li>
+              <li class="comparador-item"><span>Mascotas incluidas</span><b>Todas las del hogar</b></li>
+              <li class="comparador-item comparador-item--no"><span>Urgencia a domicilio</span><b>No incluido</b></li>
+              <li class="comparador-item comparador-item--no"><span>Internación</span><b>No incluido</b></li>
+              <li class="comparador-item comparador-item--no"><span>Cirugía de urgencia</span><b>No incluido</b></li>
+              <li class="comparador-item comparador-item--no"><span>Análisis clínicos</span><b>No incluido</b></li>
+              <li class="comparador-item comparador-item--no"><span>Cementerio</span><b>No incluido</b></li>
+              <li class="comparador-item comparador-item--no"><span>Beneficio en compras</span><b>No incluido</b></li>
+              <li class="comparador-item"><span>Zona de cobertura</span><b>Todo el país</b></li>
+            </ul>
+            <button class="boton boton--contorno boton--completo js-contratar" data-plan="180">Elegir PETS 180</button>
+          </article>
+          <article class="comparador-tarjeta comparador-tarjeta--destacada">
+            <header class="comparador-tarjeta__cabecera">
+              <span class="comparador-tarjeta__nombre">PETS 430</span>
+              <strong class="comparador-tarjeta__precio">$430<small>/mes</small></strong>
+            </header>
+            <ul class="comparador-lista">
+              <li class="comparador-item"><span>Telemedicina 24/7</span><b>✓ Incluida</b></li>
+              <li class="comparador-item"><span>Mascotas incluidas</span><b>Todas las del hogar</b></li>
+              <li class="comparador-item"><span>Urgencia a domicilio</span><b>3 sin costo/año*</b></li>
+              <li class="comparador-item"><span>Internación</span><b>1er día $0, luego 20% OFF*</b></li>
+              <li class="comparador-item"><span>Cirugía de urgencia</span><b>30% OFF</b></li>
+              <li class="comparador-item comparador-item--no"><span>Análisis clínicos</span><b>No incluido</b></li>
+              <li class="comparador-item"><span>Cementerio</span><b>20% OFF*</b></li>
+              <li class="comparador-item"><span>Beneficio en compras</span><b>10% OFF pet shop asociado</b></li>
+              <li class="comparador-item"><span>Zona de cobertura</span><b>Urgencias: Mvd, zona metro, Maldonado y Punta del Este</b></li>
+            </ul>
+            <button class="boton boton--primario boton--completo js-contratar" data-plan="430">Elegir PETS 430</button>
+          </article>
+          <article class="comparador-tarjeta">
+            <header class="comparador-tarjeta__cabecera">
+              <span class="comparador-tarjeta__nombre">VITAL PETS+</span>
+              <strong class="comparador-tarjeta__precio">$750<small>/mes</small></strong>
+            </header>
+            <ul class="comparador-lista">
+              <li class="comparador-item"><span>Telemedicina 24/7</span><b>✓ Videoconsultas ilimitadas</b></li>
+              <li class="comparador-item"><span>Mascotas incluidas</span><b>Hasta 4 (+$180 c/u extra)</b></li>
+              <li class="comparador-item"><span>Urgencia a domicilio</span><b>Hasta 2/mes*</b></li>
+              <li class="comparador-item"><span>Internación</span><b>Hasta 3 días/mes*</b></li>
+              <li class="comparador-item"><span>Cirugía de urgencia</span><b>1/año 100% cubierta*</b></li>
+              <li class="comparador-item"><span>Análisis clínicos</span><b>$1000 en bonos/mes*</b></li>
+              <li class="comparador-item"><span>Cementerio</span><b>Cremación o parcela*</b></li>
+              <li class="comparador-item"><span>Beneficio en compras</span><b>15% OFF Turacion.com</b></li>
+              <li class="comparador-item"><span>Zona de cobertura</span><b>Urgencias: Mvd, zona metro, Maldonado y Punta del Este</b></li>
+            </ul>
+            <button class="boton boton--contorno boton--completo js-contratar" data-plan="750">Elegir VITAL PETS+</button>
+          </article>
+        </div>
+
+        <p class="planes-nota">* Estos beneficios comienzan a los 90 días de afiliación. La telemedicina y las videoconsultas funcionan desde el primer día, en todo el país.</p>
+      </div>
+    </section>
+
+    <section class="pasos seccion">
+      <div class="contenedor">
+        <div class="titulo-seccion titulo-seccion--centrado aparecer">
+          <span class="volanta">CONTRATAR ES MUY SIMPLE</span>
+          <h2>En SSG Assistance, asegurar a tus mascotas es muy fácil.</h2>
+          <p>Elegís el plan, dejás tus datos y avanzás en pocos pasos hasta activar la cobertura.</p>
+        </div>
+        <div class="pasos-grilla pasos-grilla--cuatro">
+          <article class="tarjeta-paso aparecer"><span>01</span><div class="icono-paso">☝️</div><h3>Seleccioná tu plan</h3><p>Compará las coberturas y elegí la opción que mejor se adapte a tu hogar.</p></article>
+          <article class="tarjeta-paso aparecer aparecer--demora"><span>02</span><div class="icono-paso">👤</div><h3>Completá tus datos</h3><p>Ingresá tu información de contacto y domicilio para iniciar la afiliación.</p></article>
+          <article class="tarjeta-paso aparecer aparecer--demora2"><span>03</span><div class="icono-paso">💳</div><h3>Elegí el medio de pago</h3><p>Seleccioná cómo querés abonar para dejar la contratación en marcha.</p></article>
+          <article class="tarjeta-paso aparecer aparecer--demora3"><span>04</span><div class="icono-paso">🐾</div><h3>¡Listo! Ya están aseguradas</h3><p>Tus mascotas quedan cubiertas desde el primer día según el plan que elijas.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="preguntas seccion" id="preguntas">
+      <div class="contenedor preguntas__grilla">
+        <div class="titulo-seccion aparecer">
+          <span class="volanta">PREGUNTAS FRECUENTES</span>
+          <h2>Las preguntas más frecuentes de nuestros clientes.</h2>
+          <p>Antes de contratar, podés revisar acá los puntos más consultados sobre coberturas, tiempos y condiciones de uso.</p>
+          <button class="boton boton--contorno js-ir-planes">Ver los planes</button>
+        </div>
+        <div class="acordeon aparecer aparecer--demora">
+          <div class="acordeon__item">
+            <button class="acordeon__disparador">¿La telemedicina reemplaza al veterinario de siempre?<span>+</span></button>
+            <div class="acordeon__contenido"><p>No, y preferimos ser claros: lo que te damos a distancia es orientación. No te damos diagnósticos ni te recetamos remedios (salvo cuadros muy claros), y no reemplazamos una consulta presencial, un estudio ni un tratamiento. Lo que sí hacemos es ayudarte a entender qué está pasando y decirte si podés esperar o si hay que salir ya. Si es una emergencia vital, andá directo a una clínica y llamanos al 097 44 55 55.</p></div>
+          </div>
+          <div class="acordeon__item">
+            <button class="acordeon__disparador">¿Cuántas veces puedo consultarlos con el plan de $180?<span>+</span></button>
+            <div class="acordeon__contenido"><p>Te atendemos hasta 5 veces por mes, con un máximo de 2 por semana, y con eso cubrimos a todas las mascotas de tu casa con una sola cuota. Necesitamos que tengas la cuota al día para que el servicio te siga activo.</p></div>
+          </div>
+          <div class="acordeon__item">
+            <button class="acordeon__disparador">¿Desde cuándo les puedo pedir una urgencia a domicilio?<span>+</span></button>
+            <div class="acordeon__contenido"><p>A los 90 días de que te afiliás. Con el plan $430 te cubrimos 3 urgencias al año sin costo y las siguientes con 50% OFF; si hay internación, el primer día te sale $0 y los que siguen con 20% OFF. Con Vital Pets+ te cubrimos hasta 2 urgencias por mes sin costo de concurrencia. La telemedicina, en cambio, la tenés desde el primer día.</p></div>
+          </div>
+          <div class="acordeon__item">
+            <button class="acordeon__disparador">¿En qué zonas van a mi casa por una urgencia?<span>+</span></button>
+            <div class="acordeon__contenido"><p>Vamos a Montevideo, zona metropolitana, Maldonado ciudad y Punta del Este. Si vivís fuera de esa zona igual te podemos acompañar: el plan de $180 es telemedicina y te llega a cualquier punto del país. Cuando completás tus datos te avisamos si tu domicilio queda dentro o fuera.</p></div>
+          </div>
+          <div class="acordeon__item">
+            <button class="acordeon__disparador">¿Qué pasa en los primeros 90 días de Vital Pets+?<span>+</span></button>
+            <div class="acordeon__contenido"><p>Las videoconsultas ilimitadas y el 15% OFF en Turacion.com los tenés desde el día uno. El resto de los servicios te los damos al 50% OFF hasta que cumplas los 90 días. La cremación y el cementerio van aparte: ahí la carencia es de 6 meses si tu mascota tiene menos de 5 años, y de 1 año si tiene más.</p></div>
+          </div>
+          <div class="acordeon__item">
+            <button class="acordeon__disparador">¿Cuántas mascotas me cubren?<span>+</span></button>
+            <div class="acordeon__contenido"><p>Con los planes de $180 y $430 cubrimos a todas las mascotas de tu casa con una sola cuota. Con Vital Pets+ incluímos hasta 4, y si tenés más sumás $180 por cada una.</p></div>
+          </div>
+          <div class="acordeon__item">
+            <button class="acordeon__disparador">¿Hay algo que tenga que pagar aparte?<span>+</span></button>
+            <div class="acordeon__contenido"><p>Sí, y te lo decimos de entrada. En las urgencias a domicilio no te cobramos la ida, pero sí los medicamentos o materiales que se usen. En internación te cubrimos la estadía y vos abonás medicación y materiales. Y en análisis clínicos te damos $1000 en bonos por mes: si el estudio cuesta más, pagás la diferencia. Toda la cobertura aplica en casos de urgencia o emergencia, según lo define nuestro equipo veterinario.</p></div>
+          </div>
+          <div class="acordeon__item">
+            <button class="acordeon__disparador">¿Cómo los contacto cuando los necesito?<span>+</span></button>
+            <div class="acordeon__contenido"><p>Llamanos al 2915 5563 o al 4226 7747, de lunes a viernes de 9 a 17 h. Si es una emergencia, marcanos al 097 44 55 55 las 24 horas. No vas a necesitar bajarte ninguna app: nos llamás y listo.</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor pie__grilla">
+      <div>
+        <a class="marca marca--pie" href="#inicio">
+          <img src="ssg-logo.png" alt="SSG Assistance" class="marca__logo" />
+        </a>
+        <p>Desde tu hogar hasta tu salud, SSG Assistance está a tu lado para cubrir tus necesidades con soluciones efectivas.</p>
+      </div>
+      <div><h4>Salud Vital Pets</h4><a href="#planes">Pets 180</a><a href="#planes">Pets 430</a><a href="#planes">Vital Pets+</a></div>
+      <div><h4>Contacto</h4><a href="tel:+59829155563">2915 5563</a><a href="tel:+59842267747">4226 7747</a><a href="tel:+59897445555">Emergencias: 097 445 555</a></div>
+      <div><h4>Atención</h4><p>Lunes a viernes<br>9:00 a 17:00</p><p>Emergencias<br>24 horas</p></div>
+    </div>
+    <div class="contenedor pie__inferior"><span>© 2026 SSG Assistance</span><span>Los beneficios están sujetos a las condiciones de cada plan.</span></div>
+  </footer>
+
+  <!-- Modal: detalle de plan -->
+  <div class="ventana" id="ventanaDetalle" aria-hidden="true">
+    <div class="ventana__fondo js-cerrar-ventana"></div>
+    <div class="ventana__panel ventana__panel--detalle" role="dialog" aria-modal="true" aria-labelledby="detalleTitulo">
+      <button class="ventana__cerrar js-cerrar-ventana" aria-label="Cerrar">×</button>
+      <span class="ventana__antetitulo" id="detalleAntetitulo">PETS 430</span>
+      <h2 id="detalleTitulo">Condiciones del plan</h2>
+      <div id="detalleContenido"></div>
+      <button class="boton boton--primario boton--completo js-contratar" id="detalleContratar" data-plan="430">Elegir este plan →</button>
+    </div>
+  </div>
+
+  <!-- Checkout lateral -->
+  <div class="contratacion" id="contratacion" aria-hidden="true">
+    <div class="contratacion__fondo" id="contratacionFondo"></div>
+    <aside class="contratacion__panel" aria-label="Finalizar afiliación">
+      <div class="contratacion__cabecera">
+        <div><span>AFILIACIÓN ONLINE</span><h2>Tu cobertura</h2></div>
+        <button id="cerrarContratacion" aria-label="Cerrar">×</button>
+      </div>
+      <div class="contratacion__elegido">
+        <div><span id="contratacionNombrePlan">PETS 430</span><p id="contratacionDescPlan">Protección para el día a día</p></div>
+        <strong>$<b id="contratacionPrecio">430</b><small>/mes</small></strong>
+      </div>
+
+      <form id="formularioContratacion">
+        <div class="bloque-formulario">
+          <span class="bloque-formulario__titulo"><b>1</b> Datos de contacto</span>
+          <label>Nombre y apellido<input type="text" id="clienteNombre" placeholder="Ej: Sofía Rodríguez" required></label>
+          <div class="fila-campos">
+            <label>Celular<input type="tel" id="clienteCelular" placeholder="09x xxx xxx" required></label>
+            <label>Email<input type="email" id="clienteEmail" placeholder="tu@email.com" required></label>
+          </div>
+        </div>
+        <div class="bloque-formulario">
+          <span class="bloque-formulario__titulo"><b>2</b> Tu domicilio</span>
+          <label>Departamento
+            <select id="clienteDepartamento" required>
+              <option value="" disabled selected>Elegí tu departamento</option>
+              <option value="montevideo">Montevideo</option><option value="canelones">Canelones</option><option value="maldonado">Maldonado</option><option value="artigas">Artigas</option><option value="cerro-largo">Cerro Largo</option><option value="colonia">Colonia</option><option value="durazno">Durazno</option><option value="flores">Flores</option><option value="florida">Florida</option><option value="lavalleja">Lavalleja</option><option value="paysandu">Paysandú</option><option value="rio-negro">Río Negro</option><option value="rivera">Rivera</option><option value="rocha">Rocha</option><option value="salto">Salto</option><option value="san-jose">San José</option><option value="soriano">Soriano</option><option value="tacuarembo">Tacuarembó</option><option value="treinta-y-tres">Treinta y Tres</option>
+            </select>
+          </label>
+          <label>Localidad o barrio<input type="text" id="clienteLocalidad" placeholder="Ej: Pocitos, Ciudad de la Costa, Punta del Este" required></label>
+          <div class="fila-campos">
+            <label>Calle<input type="text" id="clienteCalle" placeholder="Ej: Av. Brasil" required></label>
+            <label>Número<input type="text" id="clienteNumero" placeholder="Ej: 2534" required></label>
+          </div>
+          <div class="fila-campos">
+            <label>Apto. / Casa <small>(opcional)</small><input type="text" id="clienteApto" placeholder="Ej: Apto 302"></label>
+            <label>Esquina más cercana<input type="text" id="clienteEsquina" placeholder="Ej: esq. Blanes" required></label>
+          </div>
+          <label>Referencias para llegar <small>(opcional)</small><input type="text" id="clienteReferencias" placeholder="Ej: portón verde, timbre 3, entre Rivera y Soca"></label>
+          <div class="aviso-cobertura" id="coberturaAviso" hidden></div>
+        </div>
+        <div class="bloque-formulario">
+          <span class="bloque-formulario__titulo"><b>3</b> Tus mascotas</span>
+          <label>Cantidad de mascotas
+            <select id="cantidadMascotas">
+              <option value="1" selected>1 mascota</option><option value="2">2 mascotas</option><option value="3">3 mascotas</option><option value="4">4 mascotas</option><option value="5">5 mascotas</option><option value="6">6 mascotas</option>
+              <option value="custom">Otra cantidad…</option>
+            </select>
+          </label>
+          <label id="cantidadMascotasLibreCaja" class="campo-libre" hidden>Escribí cuántas mascotas tenés
+            <input type="number" id="cantidadMascotasLibre" min="1" max="60" step="1" inputmode="numeric" placeholder="Ej: 8">
+          </label>
+          <div class="precio-ajuste" id="notaMascotasExtra">El precio mensual no cambia por la cantidad indicada.</div>
+          <label>Notas <small>(opcional)</small>
+            <textarea id="clienteNotas" rows="3" maxlength="500" placeholder="Contanos algo que debamos saber: raza, edad, alguna condición previa, horarios de contacto…"></textarea>
+          </label>
+        </div>
+        <div class="contratacion__resumen">
+          <div><span>Cuota mensual</span><strong id="resumenBase">$430</strong></div>
+          <div id="filaExtra" hidden><span>Mascotas adicionales</span><strong id="resumenExtra">$0</strong></div>
+          <div class="contratacion__total"><span>Total estimado</span><strong id="resumenTotal">$430/mes</strong></div>
+        </div>
+        <label class="casilla-legal"><input type="checkbox" id="aceptaTerminos" required><span>Acepto los <button type="button" class="enlace-legal" id="enlaceTerminos">términos y condiciones</button> del plan que estoy eligiendo.</span></label>
+        <button type="submit" class="boton boton--primario boton--completo boton--grande">Continuar al pago →</button>
+        <p class="contratacion__nota">Te llevamos a la pasarela segura de Handy para completar el pago de tu cobertura.</p>
+      </form>
+    </aside>
+  </div>
+
+  <!-- Aviso emergente: el domicilio queda fuera de la zona de urgencias -->
+  <div class="ventana" id="ventanaCobertura" aria-hidden="true">
+    <div class="ventana__fondo js-cerrar-cobertura"></div>
+    <div class="ventana__panel ventana__panel--cobertura" role="alertdialog" aria-modal="true" aria-labelledby="coberturaTitulo" aria-describedby="coberturaCuerpo">
+      <button class="ventana__cerrar js-cerrar-cobertura" aria-label="Cerrar">×</button>
+      <span class="ventana-cobertura__icono" aria-hidden="true">
+        <svg viewBox="0 0 24 24"><path d="M12 2.6c3.7 0 6.7 3 6.7 6.7 0 4.6-6.7 12.1-6.7 12.1S5.3 13.9 5.3 9.3c0-3.7 3-6.7 6.7-6.7z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="12" cy="9.2" r="2.4" fill="currentColor"/></svg>
+      </span>
+      <span class="ventana__antetitulo" id="coberturaAntetitulo">ZONA DE COBERTURA</span>
+      <h2 id="coberturaTitulo">No llegamos a tu domicilio</h2>
+      <div id="coberturaCuerpo"></div>
+      <button type="button" class="boton boton--primario boton--completo" id="coberturaCambiar">Cambiar al plan $180 →</button>
+      <button type="button" class="boton-enlace" id="coberturaSeguir">Continuar igual</button>
+    </div>
+  </div>
+
+  <div class="notificacion" id="notificacion"><span>✓</span><p><strong>Plan seleccionado</strong><small>Completá tus datos para continuar.</small></p></div>
+
+  <a class="whatsapp-flotante" href="https://wa.me/59899796345" target="_blank" rel="noopener noreferrer" aria-label="Contactar a atención al cliente por WhatsApp" title="WhatsApp atención al cliente">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 3.5A11.8 11.8 0 0 0 12.08 0C5.54 0 .22 5.32.22 11.86c0 2.09.55 4.13 1.59 5.93L.12 24l6.35-1.67a11.86 11.86 0 0 0 5.61 1.42h.01c6.54 0 11.86-5.32 11.86-11.86 0-3.17-1.23-6.14-3.45-8.39ZM12.09 21.7h-.01a9.83 9.83 0 0 1-5.01-1.37l-.36-.21-3.77.99 1.01-3.68-.23-.38a9.83 9.83 0 0 1-1.51-5.19C2.21 6.44 6.64 2 12.09 2c2.64 0 5.12 1.03 6.98 2.9a9.8 9.8 0 0 1 2.89 6.99c0 5.42-4.44 9.81-9.87 9.81Zm5.4-7.35c-.3-.15-1.77-.87-2.05-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.27-.47-2.42-1.5-.89-.79-1.5-1.77-1.67-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.49s1.07 2.89 1.22 3.09c.15.2 2.1 3.2 5.09 4.49.71.31 1.27.49 1.7.63.72.23 1.37.2 1.89.12.58-.09 1.77-.72 2.02-1.42.25-.7.25-1.3.17-1.42-.07-.12-.27-.2-.57-.35Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+  <script src="analytics.js"></script>
+</body>
+</html>

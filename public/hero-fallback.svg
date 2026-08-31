@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f8e7ef"/><stop offset="1" stop-color="#fff1dc"/></linearGradient>
+    <linearGradient id="blob" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#981b5d"/><stop offset="1" stop-color="#5b1039"/></linearGradient>
+  </defs>
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <path d="M255 584c-50-42-77-107-65-172 12-69 66-126 134-140 57-12 115 7 154 47 27-10 58-13 91-5 81 20 130 104 107 184-23 80-103 129-184 109-34-9-62-29-82-55-47 47-111 61-155 32z" fill="url(#blob)" opacity=".95"/>
+  <!-- dog -->
+  <path d="M303 397c-20-41-11-90 22-120 20-18 47-28 74-27l38-52 23 67c31 20 50 55 50 93 0 60-49 109-109 109-42 0-80-24-98-60z" fill="#fff"/>
+  <path d="M331 294l-58-45 9 82z" fill="#fff"/>
+  <circle cx="373" cy="337" r="8" fill="#5b1039"/>
+  <circle cx="443" cy="337" r="8" fill="#5b1039"/>
+  <path d="M398 365q15 14 30 0" fill="none" stroke="#5b1039" stroke-width="7" stroke-linecap="round"/>
+  <path d="M409 350l10 7-10 7-10-7z" fill="#ff8b0b"/>
+  <!-- cat -->
+  <path d="M430 541c0-69 52-125 117-125s117 56 117 125v67H430z" fill="#ffd9a6"/>
+  <path d="M453 438l12-74 61 51M640 438l-12-74-61 51" fill="#ffd9a6" stroke="#ffd9a6" stroke-width="16" stroke-linejoin="round"/>
+  <circle cx="508" cy="486" r="7" fill="#5b1039"/>
+  <circle cx="589" cy="486" r="7" fill="#5b1039"/>
+  <path d="M548 502l10 8-10 8-10-8z" fill="#981b5d"/>
+  <path d="M520 526h-55M576 526h55M520 541h-62M576 541h62" stroke="#7a4e36" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+  <circle cx="548" cy="516" r="112" fill="none" stroke="#fff" stroke-width="3" opacity=".28"/>
+  <text x="70" y="102" fill="#981b5d" font-family="Arial,sans-serif" font-size="26" font-weight="700">Cuidarlos también es prevenir.</text>
+</svg>
